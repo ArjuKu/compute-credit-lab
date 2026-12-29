@@ -31,7 +31,7 @@ export function AppSidebar({ mode, scenarios, selectedId, onSelect, onAdd, onRem
   return (
     <Sidebar collapsible="offcanvas" variant="inset">
       <SidebarHeader className="h-11 justify-center px-4">
-        <span className="font-heading text-sm font-semibold tracking-tight" translate="no">Covenant</span>
+        <span className="font-heading text-sm font-semibold tracking-tight" translate="no">Compute Credit Lab</span>
       </SidebarHeader>
 
       <SidebarContent className="gap-0 py-2">

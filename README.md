@@ -1,10 +1,10 @@
-# Covenant
+# Compute Credit Lab
 
-A compute credit lab. **Can a fleet of GPUs pay off the loan that bought them?**
+**Can a fleet of GPUs pay off the loan that bought them?**
 
-Covenant models one GPU-backed loan from both sides of the table. Borrowers see whether rental income covers each year's payment. Lenders see what selling the GPUs would recover if payments stop. Change an assumption and every number recalculates.
+Compute Credit Lab models one GPU-backed loan from both sides of the table. Borrowers see whether rental income covers each year's payment. Lenders see what selling the GPUs would recover if payments stop. Change an assumption and every number recalculates.
 
-**Try it at [covenant-lab.vercel.app](https://covenant-lab.vercel.app)** and read how it works at [covenant-about.vercel.app](https://covenant-about.vercel.app).
+**Try it at [compute-credit-lab-app.vercel.app](https://compute-credit-lab-app.vercel.app)** and read how it works at [compute-credit-lab-about.vercel.app](https://compute-credit-lab-about.vercel.app).
 
 ![Borrower view comparing two scenarios](docs/screenshots/borrower.png)
 
@@ -118,8 +118,8 @@ The repository deploys as two Vercel projects:
 
 | Project | Root directory | Settings |
 |---|---|---|
-| Tool ([covenant-lab.vercel.app](https://covenant-lab.vercel.app)) | repo root | Uses [`vercel.json`](vercel.json) to serve the lab and route `/api/*` to the engine. Set `NEXT_PUBLIC_WRITEUP_URL` to the write-up's address |
-| Write-up ([covenant-about.vercel.app](https://covenant-about.vercel.app)) | `apps/writeup` | Static export, no server compute. Set `NEXT_PUBLIC_LAB_URL` and `NEXT_PUBLIC_WRITEUP_URL` |
+| Tool ([compute-credit-lab-app.vercel.app](https://compute-credit-lab-app.vercel.app)) | repo root | Uses [`vercel.json`](vercel.json) to serve the lab and route `/api/*` to the engine. Set `NEXT_PUBLIC_WRITEUP_URL` to the write-up's address |
+| Write-up ([compute-credit-lab-about.vercel.app](https://compute-credit-lab-about.vercel.app)) | `apps/writeup` | Static export, no server compute. Set `NEXT_PUBLIC_LAB_URL` and `NEXT_PUBLIC_WRITEUP_URL` |
 
 Visitors land on the tool, and **How the model works** opens the write-up.
 
@@ -131,4 +131,4 @@ Visitors land on the tool, and **How the model works** opens the write-up.
 
 ## Limits
 
-One upfront loan in annual periods. No fees, taxes, guarantees, other collateral or interest after default. The starter deal is fictional apart from public prices, and market figures are estimates, not executed trades. Covenant is a way to reason about a deal, not a credit decision, valuation or financial advice.
+One upfront loan in annual periods. No fees, taxes, guarantees, other collateral or interest after default. The starter deal is fictional apart from public prices, and market figures are estimates, not executed trades. Compute Credit Lab is a way to reason about a deal, not a credit decision, valuation or financial advice.

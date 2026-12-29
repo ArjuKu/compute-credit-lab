@@ -1,4 +1,4 @@
-"""FastAPI entry point for Covenant."""
+"""FastAPI entry point for Compute Credit Lab."""
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -11,7 +11,7 @@ from services.calculator import calculate_deal
 load_dotenv()
 
 app = FastAPI(
-    title="Covenant API",
+    title="Compute Credit Lab API",
     description="Deterministic GPU-backed loan and collateral scenario calculations.",
     version="0.1.0",
 )

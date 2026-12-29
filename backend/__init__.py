@@ -1,1 +1,1 @@
-"""Covenant backend package."""
+"""Compute Credit Lab backend package."""

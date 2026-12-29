@@ -1,10 +1,10 @@
-# Covenant: handover
+# Compute Credit Lab: handover
 
 The state of the whole tool as of 29 December 2026, for an agent picking up the project. Read this file first, then `docs/code-guide/README.md` for file-level detail. Where the two disagree, trust this file and the code.
 
 ## 1. What it is
 
-Covenant, a compute credit lab, models one loan secured by GPUs, from both sides:
+Compute Credit Lab models one loan secured by GPUs, from both sides:
 
 - **Borrower view** (a neocloud renting out GPUs): does rental income cover each year's loan payment?
 - **Lender view** (a private credit analyst): if the borrower defaults in a chosen year, what does selling the GPUs recover, and what is the lender's return?
@@ -13,15 +13,15 @@ It is a reasoning tool, not a credit decision or valuation. The starter deal is 
 
 | | Live | Code |
 |---|---|---|
-| Tool | https://covenant-lab.vercel.app | repo root (`apps/lab` + `backend`) |
-| Write-up ("How the model works") | https://covenant-about.vercel.app | `apps/writeup` |
-| Repository | https://github.com/ArjuKu/covenant (public) | |
+| Tool | https://compute-credit-lab-app.vercel.app | repo root (`apps/lab` + `backend`) |
+| Write-up ("How the model works") | https://compute-credit-lab-about.vercel.app | `apps/writeup` |
+| Repository | https://github.com/ArjuKu/compute-credit-lab (public) | |
 
-The project was called Compute Credit Lab until 29 December 2026. The old GitHub URL redirects to the new one.
+It was briefly renamed Covenant on 29 December 2026 and then changed back the same day. Any covenant address left over is obsolete.
 
 ## 2. Repository map
 
-npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\covenant`.
+npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\Compute Credit Lab`.
 
 | Path | What it is |
 |---|---|
@@ -33,11 +33,11 @@ npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\covenant`.
 | `apps/lab/Dockerfile`, `backend/Dockerfile`, `docker-compose.yml` | Optional container setup. Not used by Vercel |
 | `docs/` | This handover, the code guide, the GPU pricing plan, and the README screenshots |
 
-Local only, never committed (listed in `.git/info/exclude`, not `.gitignore`): `Start Covenant.ps1` and `.bat` (the user's launcher), `backend/.env`, `.claude/`, `opencode.jsonc`, `portfolio/`, and a PDF brief.
+Local only, never committed (listed in `.git/info/exclude`, not `.gitignore`): `Start Compute Credit Lab.ps1` and `.bat` (the user's launcher), `backend/.env`, `.claude/`, `opencode.jsonc`, `portfolio/`, and a PDF brief.
 
 ### Run it locally
 
-- Everything at once (the user's machine only): run `Start Covenant.ps1` (add `-NoBrowser` to skip opening a tab). It starts the API on :8000 and the lab on :3000. It recognises a running app by the API title `Covenant API` and the page title `Covenant`, so keep those in step if either changes.
+- Everything at once (the user's machine only): run `Start Compute Credit Lab.ps1` (add `-NoBrowser` to skip opening a tab). It starts the API on :8000 and the lab on :3000. It recognises a running app by the API title `Compute Credit Lab API` and the page title `Compute Credit Lab`, so keep those in step if either changes.
 - API only: `cd backend; python -m uvicorn main:app --port 8000`
 - Lab only: `npm run dev:lab`. Dev output goes to `.next-dev` (`distDir`), so `next build` never breaks a running dev server.
 - Write-up: `npm run build -w @ccl/writeup`, then serve `apps/writeup/out` on 3001 (for example `python -m http.server 3001 --directory apps/writeup/out`). Or `npm run dev:writeup`.
@@ -62,7 +62,7 @@ Local only, never committed (listed in `.git/info/exclude`, not `.gitignore`): `
 
 A shadcn `Sidebar` (`variant="inset"`, collapsible with Ctrl+B) sits beside a white inset main panel. The inset is `overflow-clip`, so focusing a field never scrolls the whole panel.
 
-- **Sidebar** (`app-sidebar.tsx`): the name "Covenant" (the user may add a logo later); views Borrower and Lender; scenario rows (color dot, full name, muted repayment label that truncates, remove ✕ on hover); "Add scenario"; footer links "Load example deal" and "How the model works" (`NEXT_PUBLIC_WRITEUP_URL`, new tab).
+- **Sidebar** (`app-sidebar.tsx`): the name "Compute Credit Lab" (the user may add a logo later); views Borrower and Lender; scenario rows (color dot, full name, muted repayment label that truncates, remove ✕ on hover); "Add scenario"; footer links "Load example deal" and "How the model works" (`NEXT_PUBLIC_WRITEUP_URL`, new tab).
 - **Header bar** (h-11): sidebar trigger, breadcrumb (view › scenario), status badge, and an "Inputs" button that opens a sheet below the xl breakpoint.
 - **Results column** (scrolls on its own, max-w 1200, centred):
   - title and one-line description
@@ -124,7 +124,7 @@ A shadcn `Sidebar` (`variant="inset"`, collapsible with Ctrl+B) sits beside a wh
 
 `apps/writeup/app/page.tsx` is a blog-style article:
 
-- A slim top bar with a breadcrumb ("Covenant › How the model works") and one black "Open the lab" button.
+- A slim top bar with a breadcrumb ("Compute Credit Lab › How the model works") and one black "Open the lab" button.
 - A 48 rem article column with a sticky "On this page" rail on the right from lg up. There is no bottom call to action.
 - Sections: Overview, How to use the lab, Earn, Pay, Recover, Lender return, Starter deal, GPU market estimates, Definitions, What it leaves out, Sources.
 - Formulas, tables, steps and images sit in the same framed cards as the lab. Three credited images in `public/`.
@@ -171,16 +171,16 @@ The GPU model picker is grouped (NVIDIA high-performance AI, NVIDIA lower-cost c
 
 ## 9. Deployment
 
-Two Vercel projects on the user's Hobby (free) account, team scope `arjun-kumar1`, both connected to `ArjuKu/covenant`. Every push to `main` rebuilds both in 2–3 minutes. No custom domain: the user has no budget for one yet.
+Two Vercel projects on the user's Hobby (free) account, team scope `arjun-kumar1`, both connected to `ArjuKu/compute-credit-lab`. Every push to `main` rebuilds both in 2–3 minutes. No custom domain: the user has no budget for one yet.
 
 | Vercel project | Root directory | Addresses | Environment variables |
 |---|---|---|---|
-| `covenant` (the tool) | repo root | covenant-lab.vercel.app (alias), covenant-phi-eight.vercel.app | `NEXT_PUBLIC_WRITEUP_URL=https://covenant-about.vercel.app` |
-| `covenant-about` (the write-up) | `apps/writeup` | covenant-about.vercel.app | `NEXT_PUBLIC_LAB_URL=https://covenant-lab.vercel.app`, `NEXT_PUBLIC_WRITEUP_URL=https://covenant-about.vercel.app` |
+| `compute-credit-lab` (the tool) | repo root | compute-credit-lab-app.vercel.app | `NEXT_PUBLIC_WRITEUP_URL=https://compute-credit-lab-about.vercel.app` |
+| `compute-credit-lab-about` (the write-up) | `apps/writeup` | compute-credit-lab-about.vercel.app | `NEXT_PUBLIC_LAB_URL=https://compute-credit-lab-app.vercel.app`, `NEXT_PUBLIC_WRITEUP_URL=https://compute-credit-lab-about.vercel.app` |
 
 - The tool project uses Vercel **Services** (beta) through `vercel.json`: a `lab` service (`apps/lab/`, `framework: "nextjs"`) and a `backend` service (`backend/`, `framework: "fastapi"`, `entrypoint: "main:app"`). Rewrites send `/api/*` to the backend and everything else to the lab, keeping the `/api` prefix, which is why the FastAPI routes start with `/api`.
 - Both frameworks must be named explicitly: each folder also has a Dockerfile, and without `framework` the build fails with `MULTIPLE_FRAMEWORKS_SERVICE`.
-- `covenant.vercel.app` belongs to someone else, hence the alias.
+- `compute-credit-lab.vercel.app` belongs to someone else, hence `-app`.
 - The Vercel CLI is installed on the user's machine and signed in. In Git Bash, `vercel api` calls need `MSYS_NO_PATHCONV=1`, or the `/v9/...` paths are rewritten into Windows file paths and the call fails.
 - GitHub: `gh` is at `C:\Program Files\GitHub CLI\gh.exe`, signed in as ArjuKu. Commits use the repo-local identity `ArjuKu <63955069+ArjuKu@users.noreply.github.com>`. The repo's homepage link points to the tool.
 

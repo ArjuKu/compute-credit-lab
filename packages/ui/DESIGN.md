@@ -1,4 +1,4 @@
-# Covenant design system
+# Compute Credit Lab design system
 
 Shared by `apps/lab` and `apps/writeup`. Components are shadcn/ui (new-york style, Radix primitives) living in `src/components`; tokens live in `src/styles/globals.css`. Import from `@ccl/ui/components/*`, `@ccl/ui/lib/*` and `@ccl/ui/globals.css`.
 

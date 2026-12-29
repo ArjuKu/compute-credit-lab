@@ -4,9 +4,9 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Covenant",
-  description: "A compute credit lab. Model a GPU-backed loan: what the fleet earns, what it owes, and what a lender recovers if payments stop.",
-  applicationName: "Covenant",
+  title: "Compute Credit Lab",
+  description: "Model a GPU-backed loan: what the fleet earns, what it owes, and what a lender recovers if payments stop.",
+  applicationName: "Compute Credit Lab",
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light" };
