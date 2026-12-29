@@ -128,7 +128,7 @@ export default function Article() {
         <div className="mx-auto flex h-11 max-w-6xl items-center justify-between gap-3 px-5">
           <nav aria-label="Breadcrumb">
             <ol className="flex items-center gap-1.5 text-sm text-muted-foreground">
-              <li className="font-heading font-semibold text-foreground" translate="no">Compute Credit Lab</li>
+              <li className="font-heading font-semibold text-foreground" translate="no">Covenant</li>
               <li aria-hidden="true" className="hidden sm:block"><ChevronRight className="size-3.5" /></li>
               <li aria-current="page" className="hidden sm:block">How the model works</li>
             </ol>
@@ -141,7 +141,7 @@ export default function Article() {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-5 lg:grid-cols-[minmax(0,48rem)_13rem] lg:justify-between">
         <main id="main" className="prose-article min-w-0 pt-10 pb-24">
           <p className="text-sm text-muted-foreground">Methodology, December 2026</p>
-          <h1 className="mt-2 text-3xl leading-tight font-semibold md:text-4xl">How Compute Credit Lab models a GPU-backed loan</h1>
+          <h1 className="mt-2 text-3xl leading-tight font-semibold md:text-4xl">How Covenant models a GPU-backed loan</h1>
           <p className="mt-4 text-lg text-muted-foreground">
             One loan secured by GPUs, seen from both sides. The borrower view tests whether rental income covers each year’s payment. The lender view tests what selling the GPUs would recover if payments stop.
           </p>

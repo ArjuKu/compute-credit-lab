@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const title = "How Compute Credit Lab models a GPU-backed loan";
+const title = "How Covenant models a GPU-backed loan";
 const description = "The formulas, starter assumptions and sources behind a tool that tests whether GPUs can pay off the loan that bought them.";
 
 export const metadata: Metadata = {

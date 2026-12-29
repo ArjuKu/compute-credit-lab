@@ -1,4 +1,4 @@
-# Compute Credit Lab: handover
+# Covenant: handover
 
 Written 29 December 2026 for an agent picking up the project. It covers what the tool is, how it is built and sequenced, the design rules, what changed in the latest rework, how it was tested, and the next task. Read this file first, then `docs/code-guide/README.md` for file-level detail.
 
@@ -6,7 +6,7 @@ Written 29 December 2026 for an agent picking up the project. It covers what the
 
 ## 1. What the tool is
 
-Compute Credit Lab models one loan secured by GPUs, from both sides:
+Covenant, a compute credit lab, models one loan secured by GPUs, from both sides. It was called Compute Credit Lab until 29 December 2026; the local project folder and launcher scripts keep the old name:
 
 - **Borrower view** (a neocloud renting out GPUs): does rental income cover each year's loan payment?
 - **Lender view** (a private credit analyst): if the borrower defaults in a chosen year, what does selling the GPUs recover, and what is the lender's return?
@@ -53,7 +53,7 @@ npm workspaces, repo root `C:\Users\ajjuk\Desktop\Projects\Compute Credit Lab`.
 
 A shadcn `Sidebar` (`variant="inset"`, collapsible with Ctrl+B) sits beside a white inset main panel.
 
-- **Sidebar** (`app-sidebar.tsx`): the name "Compute Credit Lab" (the user will add a logo); views Borrower and Lender; scenario rows (color dot, name, muted repayment label, remove ✕ on hover); "Add scenario"; footer links "Load example deal" and "How the model works" (`NEXT_PUBLIC_WRITEUP_URL`, opens in a new tab).
+- **Sidebar** (`app-sidebar.tsx`): the name "Covenant" (the user will add a logo); views Borrower and Lender; scenario rows (color dot, name, muted repayment label, remove ✕ on hover); "Add scenario"; footer links "Load example deal" and "How the model works" (`NEXT_PUBLIC_WRITEUP_URL`, opens in a new tab).
 - **Header bar** (h-11): sidebar trigger, breadcrumb (view › scenario), status area, and an "Inputs" button that opens a sheet below the xl breakpoint.
 - **Results column** (scrolls on its own, max-w 1200, centred):
   - title and description line

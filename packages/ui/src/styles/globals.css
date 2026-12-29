@@ -14,7 +14,7 @@
 @source "../lib";
 
 /*
- * Compute Credit Lab design tokens. Light mode only.
+ * Covenant design tokens. Light mode only.
  * Warm neutral greys: a grey shell, white canvas, grey card frames with white insets.
  * Near-black is the accent; green and red only mean surplus and shortfall.
  * See packages/ui/DESIGN.md.

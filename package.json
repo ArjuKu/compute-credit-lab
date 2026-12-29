@@ -1,5 +1,5 @@
 {
-  "name": "compute-credit-lab",
+  "name": "covenant",
   "private": true,
   "workspaces": [
     "apps/*",

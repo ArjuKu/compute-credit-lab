@@ -3,9 +3,9 @@ import { Toaster } from "@ccl/ui/components/sonner";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Compute Credit Lab",
-  description: "Model a GPU-backed loan: what the fleet earns, what it owes, and what a lender recovers if payments stop.",
-  applicationName: "Compute Credit Lab",
+  title: "Covenant",
+  description: "A compute credit lab. Model a GPU-backed loan: what the fleet earns, what it owes, and what a lender recovers if payments stop.",
+  applicationName: "Covenant",
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light" };

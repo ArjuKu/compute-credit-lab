@@ -1,8 +1,8 @@
-# Compute Credit Lab
+# Covenant
 
-**Can a fleet of GPUs pay off the loan that bought them?**
+A compute credit lab. **Can a fleet of GPUs pay off the loan that bought them?**
 
-Compute Credit Lab models one GPU-backed loan from both sides of the table. Borrowers see whether rental income covers each year's payment. Lenders see what selling the GPUs would recover if payments stop. Change an assumption and every number recalculates.
+Covenant models one GPU-backed loan from both sides of the table. Borrowers see whether rental income covers each year's payment. Lenders see what selling the GPUs would recover if payments stop. Change an assumption and every number recalculates.
 
 ![Borrower view comparing two scenarios](docs/screenshots/borrower.png)
 
@@ -129,4 +129,4 @@ Visitors land on the tool, and **How the model works** opens the write-up.
 
 ## Limits
 
-One upfront loan in annual periods. No fees, taxes, guarantees, other collateral or interest after default. The starter deal is fictional apart from public prices, and market figures are estimates, not executed trades. Compute Credit Lab is a way to reason about a deal, not a credit decision, valuation or financial advice.
+One upfront loan in annual periods. No fees, taxes, guarantees, other collateral or interest after default. The starter deal is fictional apart from public prices, and market figures are estimates, not executed trades. Covenant is a way to reason about a deal, not a credit decision, valuation or financial advice.

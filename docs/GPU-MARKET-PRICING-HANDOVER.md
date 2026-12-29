@@ -1,4 +1,4 @@
-# Compute Credit Lab handover: Daily GPU market prices
+# Covenant handover: Daily GPU market prices
 
 **Goal:** Selecting a GPU in the existing **GPU model** dropdown fills in the latest verified USD estimates for **Price per paid GPU-hour** and **Price per GPU**. Both remain editable. Credit Lab is a financing tool, not a rental marketplace.
 

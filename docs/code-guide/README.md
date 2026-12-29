@@ -1,4 +1,4 @@
-# Compute Credit Lab — plain-English code guide
+# Covenant — plain-English code guide
 
 This guide is updated alongside the prototype. It describes what the current code does,
 not what a later production version might do.

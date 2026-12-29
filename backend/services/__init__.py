@@ -1,1 +1,1 @@
-"""Business logic for the Compute Credit Lab API."""
+"""Business logic for the Covenant API."""
