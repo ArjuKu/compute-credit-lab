@@ -1,0 +1,12 @@
+@import "@ccl/ui/globals.css";
+
+@source "../app";
+
+/* Long-form reading: larger body text, generous line height. */
+.prose-article {
+  font-size: 16px;
+  line-height: 1.75;
+}
+.prose-article h2 {
+  scroll-margin-top: 5rem;
+}

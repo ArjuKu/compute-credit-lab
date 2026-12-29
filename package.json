@@ -1,0 +1,15 @@
+{
+  "name": "compute-credit-lab",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:lab": "npm run dev -w @ccl/lab",
+    "dev:writeup": "npm run dev -w @ccl/writeup",
+    "build": "npm run build -w @ccl/lab && npm run build -w @ccl/writeup",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
