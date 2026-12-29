@@ -17,11 +17,11 @@ It is a reasoning tool, not a credit decision or valuation. The starter deal is 
 | Write-up ("How the model works") | https://covenant-about.vercel.app | `apps/writeup` |
 | Repository | https://github.com/ArjuKu/covenant (public) | |
 
-The project was called Compute Credit Lab until 29 December 2026. The local folder and the launcher scripts keep that name, and the old GitHub URL redirects to the new one.
+The project was called Compute Credit Lab until 29 December 2026. The old GitHub URL redirects to the new one.
 
 ## 2. Repository map
 
-npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\Compute Credit Lab`.
+npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\Covenant`.
 
 | Path | What it is |
 |---|---|
@@ -33,11 +33,11 @@ npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\Compute Credit Lab`
 | `apps/lab/Dockerfile`, `backend/Dockerfile`, `docker-compose.yml` | Optional container setup. Not used by Vercel |
 | `docs/` | This handover, the code guide, the GPU pricing plan, and the README screenshots |
 
-Local only, never committed (listed in `.git/info/exclude`, not `.gitignore`): `Start Compute Credit Lab.ps1` and `.bat` (the user's launcher), `backend/.env`, `.claude/`, `opencode.jsonc`, `portfolio/`, and a PDF brief.
+Local only, never committed (listed in `.git/info/exclude`, not `.gitignore`): `Start Covenant.ps1` and `.bat` (the user's launcher), `backend/.env`, `.claude/`, `opencode.jsonc`, `portfolio/`, and a PDF brief.
 
 ### Run it locally
 
-- Everything at once (the user's machine only): run `Start Compute Credit Lab.ps1` (add `-NoBrowser` to skip opening a tab). It starts the API on :8000 and the lab on :3000. It recognises a running app by the API title `Covenant API` and the page title `Covenant`, so keep those in step if either changes.
+- Everything at once (the user's machine only): run `Start Covenant.ps1` (add `-NoBrowser` to skip opening a tab). It starts the API on :8000 and the lab on :3000. It recognises a running app by the API title `Covenant API` and the page title `Covenant`, so keep those in step if either changes.
 - API only: `cd backend; python -m uvicorn main:app --port 8000`
 - Lab only: `npm run dev:lab`. Dev output goes to `.next-dev` (`distDir`), so `next build` never breaks a running dev server.
 - Write-up: `npm run build -w @ccl/writeup`, then serve `apps/writeup/out` on 3001 (for example `python -m http.server 3001 --directory apps/writeup/out`). Or `npm run dev:writeup`.
