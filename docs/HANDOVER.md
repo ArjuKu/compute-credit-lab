@@ -21,7 +21,7 @@ The project was called Compute Credit Lab until 29 December 2026. The old GitHub
 
 ## 2. Repository map
 
-npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\Covenant`.
+npm workspaces. Local root: `C:\Users\ajjuk\Desktop\Projects\covenant`.
 
 | Path | What it is |
 |---|---|
