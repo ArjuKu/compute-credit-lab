@@ -4,6 +4,8 @@ A compute credit lab. **Can a fleet of GPUs pay off the loan that bought them?**
 
 Covenant models one GPU-backed loan from both sides of the table. Borrowers see whether rental income covers each year's payment. Lenders see what selling the GPUs would recover if payments stop. Change an assumption and every number recalculates.
 
+**Try it at [covenant-lab.vercel.app](https://covenant-lab.vercel.app)** and read how it works at [covenant-about.vercel.app](https://covenant-about.vercel.app).
+
 ![Borrower view comparing two scenarios](docs/screenshots/borrower.png)
 
 ## Who it's for
@@ -116,8 +118,8 @@ The repository deploys as two Vercel projects:
 
 | Project | Root directory | Settings |
 |---|---|---|
-| Tool | repo root | Uses [`vercel.json`](vercel.json) to serve the lab and route `/api/*` to the engine. Set `NEXT_PUBLIC_WRITEUP_URL` to the write-up's address |
-| Write-up | `apps/writeup` | Static export, no server compute. Set `NEXT_PUBLIC_LAB_URL` and `NEXT_PUBLIC_WRITEUP_URL` |
+| Tool ([covenant-lab.vercel.app](https://covenant-lab.vercel.app)) | repo root | Uses [`vercel.json`](vercel.json) to serve the lab and route `/api/*` to the engine. Set `NEXT_PUBLIC_WRITEUP_URL` to the write-up's address |
+| Write-up ([covenant-about.vercel.app](https://covenant-about.vercel.app)) | `apps/writeup` | Static export, no server compute. Set `NEXT_PUBLIC_LAB_URL` and `NEXT_PUBLIC_WRITEUP_URL` |
 
 Visitors land on the tool, and **How the model works** opens the write-up.
 
