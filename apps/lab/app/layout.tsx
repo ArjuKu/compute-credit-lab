@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Toaster } from "@ccl/ui/components/sonner";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
